@@ -3,7 +3,7 @@ module github.com/RyanHirsch/CLIProxyAPI/fork-plugins/clickhouse-log
 go 1.26.10
 
 require (
-	github.com/MoeForge/moego v0.1.0-alpha.5
+	github.com/MoeForge/moego v0.1.0-alpha.6
 	github.com/router-for-me/CLIProxyAPI/v8 v8.0.0
 	github.com/sirupsen/logrus v1.9.3
 	gopkg.in/yaml.v3 v3.0.1
